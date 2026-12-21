@@ -1,0 +1,31 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int CountVowelsX(char *str)
+{
+    int iCountX =0;
+
+    while(*str != '\0')
+    {
+        if((*str =='a') || (*str =='e') || (*str =='i') || (*str =='o') || (*str =='u'))
+        {
+            iCountX++;
+        }
+        str++;
+    }
+    return iCountX;
+}
+
+int main()
+{
+    char Arr[100] = {'\0'};
+    int iRet =0;
+
+    printf("Enter the String :\n");
+    scanf("%[^'\n']s",Arr);
+
+    iRet =CountVowelsX(Arr);
+    printf("Vowels are :%d\n",iRet);
+
+    return EXIT_SUCCESS;
+}
